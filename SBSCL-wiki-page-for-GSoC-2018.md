@@ -2,23 +2,23 @@
 
 The Systems Biology Simulation Core Library provides an efficient and exhaustive Java™ implementation of methods to interpret the content of models encoded in the Systems Biology Markup Language [SBML](http://sbml.org) and its numerical solution. This library is based on the [JSBML](http://sbml.org/Software/JSBML) project and can be used on every operating system, for which a Java Virtual Machine is available.
 
-`In future, Shalin will continue to contribute to SBSCL, however, this and all other work will happen on Draeger's GitHub repository. This repository will only serve as a demonstration of Shalin's summer work for GSoC'18.`
+`In future, Shalin will continue to contribute to SBSCL, however, this and all other work will happen on Draeger lab GitHub repository. This repository will only serve as a demonstration of Shalin's summer work for GSoC'18.`
 
 ## Important links
 - [Shalin's GSoC proposal abstract](https://summerofcode.withgoogle.com/projects/#4691862107979776)
 - [Shalin's weekly GSoC blog](https://ssdoesgsoc.wordpress.com/)
 - [Shalin's forked GitHub repository for GSoC work](https://github.com/shalinshah1993/SBSCL)
-- [Dr. Dräger's original GitHub repository](https://github.com/draeger-lab/SBSCL)
+- [Draeger lab original GitHub repository](https://github.com/draeger-lab/SBSCL)
 - [Pull-request with a list of all the commits](https://github.com/draeger-lab/SBSCL/pull/2)
 - [Shalin's official website](http://people.duke.edu/~sns37/)
 
 ## A short summary of GSoC summer work:
 
 ### Proposed work finished:
-- Added support for repeatedTasks, post-processing repeatedTasks
+- Added support for repeatedTasks, post-processing repeated tasks
 - Added support for simulation graph plots
 - Added support for simulating hierarchical SBML models
-- Replaced prioprietary IBM cplex dependency with open-source library SCPsolver
+- Replaced proprietary IBM cplex dependency with open-source library SCPsolver
 - Support for reading OMEX files
 
 ### Additional work finished:
@@ -34,7 +34,4 @@ The Systems Biology Simulation Core Library provides an efficient and exhaustive
 - Several other bug-fixes and updated README
 
 ### Conclusion
-All the work mentioned above has been extensively discussed and merged with Dr. Dräger's GitHub repository using a [pull-request](https://github.com/draeger-lab/SBSCL/pull/2). Additionally, all the issues created on this forked repository have been transferred to the original repository using [Issue mover for GitHub](https://github-issue-mover.appspot.com/)
-
-
-
+All the work mentioned above has been extensively discussed and merged with Draeger lab GitHub repository using a [pull-request](https://github.com/draeger-lab/SBSCL/pull/2). Additionally, all the issues created on this forked repository have been transferred to the original repository using [Issue mover for GitHub](https://github-issue-mover.appspot.com/)
