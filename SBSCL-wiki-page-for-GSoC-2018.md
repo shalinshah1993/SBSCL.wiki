@@ -21,7 +21,7 @@ The Systems Biology Simulation Core Library provides an efficient and exhaustive
 - Replaced prioprietary IBM cplex dependency with open-source library SCPsolver
 - Support for reading OMEX files
 
-### Additional work finised:
+### Additional work finished:
 - Reorganized simulation-core code as per maven standards
 - Added JUnit tests to check features in the current build
 - Added support for Travis continuous integration for build check
@@ -33,8 +33,8 @@ The Systems Biology Simulation Core Library provides an efficient and exhaustive
 - Updated javadoc and license files using maven
 - Several other bug-fixes and updated README
 
-## Future 
-All the work mentioned above has been extensively discussed and merged with Dr. Dräger's GitHub repository using a [pull-request](https://github.com/draeger-lab/SBSCL/pull/2). Additionally, all the issues created on this forked repository have been transfer to the original repository using [Issue mover for GitHub](https://github-issue-mover.appspot.com/)
+### Conclusion
+All the work mentioned above has been extensively discussed and merged with Dr. Dräger's GitHub repository using a [pull-request](https://github.com/draeger-lab/SBSCL/pull/2). Additionally, all the issues created on this forked repository have been transferred to the original repository using [Issue mover for GitHub](https://github-issue-mover.appspot.com/)
 
 
 
