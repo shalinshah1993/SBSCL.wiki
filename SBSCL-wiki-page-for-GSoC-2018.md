@@ -1,9 +1,16 @@
-## Library introduction
+## Introduction
 
 The Systems Biology Simulation Core Library provides an efficient and exhaustive Java™ implementation of methods to interpret the content of models encoded in the Systems Biology Markup Language [SBML](http://sbml.org) and its numerical solution. This library is based on the [JSBML](http://sbml.org/Software/JSBML) project and can be used on every operating system, for which a Java Virtual Machine is available.
 
-## Difference between forked repo and orginal repo
-The original simulation library was developed by Dr. Dräger and others which is maintained [on his github account](https://github.com/draeger-lab/SBSCL). This repository was forked from the original version before summer 2018 as part of [Shalin's GSoC project](https://summerofcode.withgoogle.com/projects/#4691862107979776). During the course of summer, all the features and bug-fixes were added to this forked repositiory.
+`In future, Shalin will continue to contribute to SBSCL, however, this and all other work will happen on Draeger's GitHub repository. This repository will only serve as a demonstration of Shalin's summer work for GSoC'18.`
+
+## Important links
+- [Shalin's GSoC proposal abstract](https://summerofcode.withgoogle.com/projects/#4691862107979776)
+- [Shalin's weekly GSoC blog](https://ssdoesgsoc.wordpress.com/)
+- [Shalin's forked GitHub repository for GSoC work](https://github.com/shalinshah1993/SBSCL)
+- [Dr. Dräger's original GitHub repository](https://github.com/draeger-lab/SBSCL)
+- [Pull-request with a list of all the commits](https://github.com/draeger-lab/SBSCL/pull/2)
+- [Shalin's official website](http://people.duke.edu/~sns37/)
 
 ## A short summary of GSoC summer work:
 
@@ -29,12 +36,5 @@ The original simulation library was developed by Dr. Dräger and others which is
 ## Future 
 All the work mentioned above has been extensively discussed and merged with Dr. Dräger's GitHub repository using a [pull-request](https://github.com/draeger-lab/SBSCL/pull/2). Additionally, all the issues created on this forked repository have been transfer to the original repository using [Issue mover for GitHub](https://github-issue-mover.appspot.com/)
 
-`In future, Shalin will continue to contribute to SBSCL, however, this and all other work will happen on Draeger's GitHub repository. This repository will only serve as a demonstration of Shalin's summer work for GSoC'18.`
 
-## Important links
-- [Shalin's GSoC proposal abstract](https://summerofcode.withgoogle.com/projects/#4691862107979776)
-- [Shalin's weekly GSoC blog](https://ssdoesgsoc.wordpress.com/)
-- [Shalin's forked GitHub repository](https://github.com/shalinshah1993/SBSCL)
-- [Pull-request with a list of all the commits](https://github.com/draeger-lab/SBSCL/pull/2)
-- [Shalin's offical website](http://people.duke.edu/~sns37/)
 
